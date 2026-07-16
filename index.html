@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Archivio del Tempo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="page">
+
+<div class="pergamena">
+
+<div class="top">
+
+<div class="cartiglio">
+
+ARCHIVIO DEL TEMPO
+
+</div>
+
+<h2>GIARDINO DEI SETTE SEGRETI</h2>
+
+</div>
+
+<div class="sigillo" id="sigillo">
+
+🗝
+
+</div>
+
+<p class="intro">
+
+Custodi...
+
+<br><br>
+
+Avete raggiunto l'Archivio del Tempo.
+
+Solo chi conosce la <b>Parola Custodita</b>
+
+potrà ascoltare il prossimo Messaggio.
+
+</p>
+
+<div id="login">
+
+<input
+type="password"
+id="password"
+placeholder="Inserisci la Parola Custodita">
+
+<button onclick="controllaPassword()">
+
+ACCEDI
+
+</button>
+
+<p id="errore"></p>
+
+</div>
+
+<div id="missione">
+
+<h2>
+
+ACCESSO AUTORIZZATO
+
+</h2>
+
+<p>
+
+Benvenuti Custodi.
+
+<br>
+
+Missione sbloccata.
+
+</p>
+
+<button id="playButton">
+
+▶ ASCOLTA IL MESSAGGIO
+
+</button>
+
+<audio id="audio">
+
+<source src="audio/messaggio.m4a" type="audio/mp4">
+
+</audio>
+
+<p id="fine">
+
+✔ Messaggio ricevuto.
+
+<br><br>
+
+Il Tempo continua il suo cammino.
+
+<br><br>
+
+Chiudete questa pagina
+
+e proseguite la Missione.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

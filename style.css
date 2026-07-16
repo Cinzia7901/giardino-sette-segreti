@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#d9c9a3;
+    font-family:'Cormorant Garamond', serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background-image:
+        radial-gradient(rgba(255,255,255,.15) 1px, transparent 1px),
+        radial-gradient(rgba(0,0,0,.03) 1px, transparent 1px);
+    background-size:30px 30px;
+}
+
+.page{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.pergamena{
+    width:700px;
+    max-width:95%;
+    background:#f8f0dc;
+    border:10px solid #d8c39b;
+    border-radius:20px;
+    padding:50px;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+    position:relative;
+}
+
+.pergamena::before{
+    content:"";
+    position:absolute;
+    inset:12px;
+    border:2px solid #9a7d42;
+    border-radius:12px;
+    pointer-events:none;
+}
+
+.cartiglio{
+    background:#3e6b3c;
+    color:white;
+    display:inline-block;
+    padding:12px 30px;
+    border-radius:30px;
+    font-family:'Cinzel', serif;
+    font-size:20px;
+    letter-spacing:2px;
+    margin-bottom:25px;
+}
+
+.top{
+    text-align:center;
+}
+
+.top h2{
+    color:#2d4b2e;
+    font-family:'Cinzel', serif;
+    margin-bottom:30px;
+}
+
+.sigillo{
+    width:120px;
+    height:120px;
+    margin:25px auto;
+    border-radius:50%;
+    background:#d9b75e;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:54px;
+    box-shadow:0 0 20px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+.sigillo.attivo{
+    transform:scale(1.1) rotate(10deg);
+    box-shadow:0 0 35px gold;
+}
+
+.intro{
+    text-align:center;
+    font-size:28px;
+    color:#4b3d28;
+    line-height:1.5;
+    margin-bottom:35px;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    border-radius:10px;
+    border:2px solid #8c6f3d;
+    font-size:22px;
+    text-align:center;
+    background:white;
+}
+
+button{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    background:#3f7c43;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+}
+
+#errore{
+    color:#b40000;
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+    min-height:25px;
+}
+
+#missione{
+    display:none;
+    text-align:center;
+    margin-top:40px;
+}
+
+#missione h2{
+    font-family:'Cinzel', serif;
+    color:#2f5d34;
+    margin-bottom:20px;
+}
+
+#missione p{
+    font-size:26px;
+    line-height:1.6;
+}
+
+#playButton{
+    margin-top:30px;
+}
+
+audio{
+    width:100%;
+    margin-top:25px;
+}
+
+#fine{
+    display:none;
+    margin-top:30px;
+    font-size:24px;
+    color:#2f5d34;
+    font-weight:bold;
+}
